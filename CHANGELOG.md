@@ -24,6 +24,8 @@ tagged, newest first. `## [Unreleased]` collects changes made since the latest t
 ### Changed
 - `host/requirements.lock.txt`: numpy 2.5.3 → 2.5.4 (Python 3.12+ only; 3.11 keeps 2.4.6),
   websockets 17.1 → 17.2, rpds-py 2026.6.3 → 2026.9.1, iniconfig 2.3.0 → 2.3.1 (tests only).
+- `host/requirements.lock.txt`: websockets 17.2 → 17.4, aioice 0.10.2 → 0.11.0,
+  zeroconf 0.151.5 → 0.153.0, pytest 9.1.1 → 9.2.0 and pluggy 1.6.0 → 1.7.0 (tests only).
 - **The copyright holder is now written as Jose Cynon Luna** (previously James Luna; same
   person) in every file header, `NOTICE`, the README, both apps' About screens and the
   package metadata. The license (GPL-3.0-or-later) is unchanged.
